@@ -30,8 +30,49 @@ Three crops, one consistent engineering approach: the same core architecture (da
 AGRI-EYE TRIO K is designed as a two-engine platform:
 - **Online Engine** (this repository): Google Earth Engine scripts for satellite-based monitoring — no hardware required, runs entirely in-browser.
 - **Offline Engine** *(companion project)*: a Python-based analysis engine for drone imagery, with a universal sensor adapter architecture, for farms needing higher-resolution, on-demand data beyond satellite revisit cycles.
+- **Desktop application:** a hybrid desktop platform (v1.2.1) connecting the online satellite screening with offline drone/raster workflows, GIS outputs and reporting. Its source code is **not** in this repository.
 
-A bilingual (English/Romanian) landing page introduces the platform to Romanian agribusinesses and partners.
+The wider platform, as presented on the project website, also includes olive, peanut/groundnut, soil analysis and a universal engine. Those modules are **not** in this repository; this repository covers the Romania wheat, potato and corn demo modules only.
+
+- **Project website:** https://agri-eye3k.pages.dev/
+- **KM COMPANY:** https://km-company.pages.dev/
+
+## 📸 Screenshots — desktop & mobile
+
+The desktop application (v1.2.1) in action — satellite analysis of a farm in Italy, in Italian and English interfaces, plus the mobile app.
+
+![AGRI-EYE TRIO K — drone over farmland](screenshots/01-hero-drone-fields.jpg)
+
+### Desktop — Italy farm analysis (v1.2.1)
+
+![Desktop — Italy farm analysis, Italian interface](screenshots/02-desktop-italy-analysis-v121.jpg)
+
+![Desktop — wheat analysis, English interface, NDVI 0.341](screenshots/03-desktop-english-wheat-v121.jpg)
+
+![Desktop — Relative Field Vigor map, 3.18 ha field in Italy](screenshots/04-desktop-italy-field-vigor-v121.jpg)
+
+![Desktop — exported PDF report](screenshots/05-desktop-pdf-report.jpg)
+
+### Mobile app
+
+![Mobile — wheat field map, Arabic interface](screenshots/06-mobile-wheat-map-ar.jpg)
+
+![Mobile — vegetation statistics, Arabic interface](screenshots/07-mobile-statistics-ar.jpg)
+
+![Mobile — field map, English interface](screenshots/08-mobile-map-en.jpg)
+
+## 🎥 Live demo
+
+The full desktop application (AGRI-EYE TRIO K v1.2.1) is **not publicly available for download**, and no public trial version is offered. No demo video is published.
+
+A live demo is available **on request only**, in a direct meeting or a video call, run by the developer on the developer's own computer.
+
+- What you will see in the demo: satellite analysis with Google Earth Engine (Sentinel-2 / Sentinel-1), offline drone / GeoTIFF analysis, vegetation and moisture indices (NDVI, NDRE, NDMI, NDWI, EVI2), and PDF / GeoJSON / KML / KMZ / Shapefile exports.
+- What is not shared in the demo: the source code, the offline engine, and any API keys or credentials.
+
+Source code is available for acquisition **under a signed contract only**.
+
+To request a demo: khaled.albakour.geo@gmail.com
 
 ## 🚀 How to Use Any Module
 
@@ -46,6 +87,8 @@ A bilingual (English/Romanian) landing page introduces the platform to Romanian 
 ## ⚠️ Disclaimer
 
 These are decision-support / research prototypes. Thresholds and weights (vegetation-index cut-points, disease-risk weighting, yield models) are expert-estimated from agronomic literature, not field-calibrated with verified ground-truth data for every specific region. Validate against real field observations before operational or commercial use.
+
+Indicators are decision-support tools and do not independently confirm crop diseases, water quantities, or expected yields.
 
 ## 📜 License
 
